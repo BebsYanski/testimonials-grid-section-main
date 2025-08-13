@@ -1,0 +1,129 @@
+:root{
+    --purple-500: hsl(263, 55%, 52%);
+    --purple-300: hsl(264, 55%, 80%);
+    --purple-50: hsl(260, 100%, 95%);
+    --White: hsl(0, 0%, 100%);
+--Grey-100: hsl(214, 17%, 92%);
+--Grey-200: hsl(0, 0%, 81%);
+--Grey-400: hsl(224, 10%, 45%);
+--Grey-500: hsl(217, 19%, 35%);
+--Dark-blue: hsl(219, 29%, 14%);
+--Black: hsl(0, 0%, 7%);
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: var(--White);
+    color: var(--Grey-500);
+    line-height: 1.5;
+    font-size: 13px;
+    font-weight: 500;
+}
+header {
+    /* background-color: var(--Dark-blue); */
+    /* color: var(--White); */
+    padding: 0  0 1rem;
+    text-align: center;
+}
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 50%;
+    border: 2px solid var(--Grey-200);
+}
+
+h1,h2,h3,h4,h5,h6{
+    font-weight: 600;
+    line-height: 1.2;
+    color: var(--Dark-blue);
+}
+blockquote{
+    font-size: .8rem;
+    line-height: 1.2;
+}
+blockquote p:nth-of-type(1){
+    font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: .6em;
+}
+.container {
+    width: 90%;
+    max-width: 1440px;
+    min-width: 375px;
+    margin: 0 auto;
+}
+.main {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+    padding: 2rem 0;
+}
+.testimony{
+    background-color: var(--Dark-blue);
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0px 10px 20px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+    color: var(--White);
+    position: relative;
+    cursor: pointer;
+}
+.testimonial-white{
+    background-color: var(--White);
+    color: var(--Grey-500);
+}
+.testimonial-purple{
+    background-color: var(--purple-500);
+    color: var(--White);
+}
+.testimonial-gray{
+    background-color: var(--Grey-500);
+    color: var(--White);
+}
+.testimonial-black{
+    background-color: var(--Black);
+    color: var(--White);
+}
+.testimony:hover {
+    transform: translateY(-10px);
+}
+.row-2{
+    grid-row: 1/span 2;
+    grid-column: 4/5;
+}
+.col-2{
+    grid-column: span 2;
+}
+.flex{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+.bg-pattern-quotation{
+    position: absolute;
+    top: 0rem;
+    right: 5rem;
+    width: 8rem;
+    height: 8rem;
+    opacity: 0.2;
+    /* z-index: ; */
+}
+
+@media screen and (max-width: 60em) {
+    .main {
+        grid-template-columns: 1fr;
+    }
+    .row-2{
+    grid-row: 5/span 2;
+    grid-column: 1/span 1;
+}
+.col-2{
+    grid-column: span 1;
+}
+    
+}
